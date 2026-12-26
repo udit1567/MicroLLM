@@ -1,0 +1,1121 @@
+Which web apps did Udit build? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+Tell me a fact about Number Plate Recognition. Number Plate Recognition shows the live video on a web dashboard.
+What is the tech stack of Gemma Chat? Gemma Chat is built with FastAPI, LangGraph, LangChain and Ollama.
+Tell me about Udit. Udit Maurya is a Software and ML Engineer from Varanasi, India.
+What is Pico Oscilloscope? Pico Oscilloscope is a two-channel oscilloscope that shows signals on a phone.
+Where does Udit study? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Tell me about Brain Tumor Detection. Brain Tumor Detection is a CNN that classifies brain MRI scans into four classes.
+What are the achievements of Udit? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+
+When did Udit start circuit_forge? Udit started circuit_forge in 2023.
+How does Udit make models small? Udit optimizes models with quantization, pruning and latency tuning.
+Can I hire Udit? Udit is open to internships and full-time roles in software and ML.
+Describe Household Services. Household Services is a home services platform for admins, professionals and customers.
+What is the CGPA of Udit at IIT Madras? The CGPA of Udit at IIT Madras is 8.37.
+What is Pico Oscilloscope built with? Pico Oscilloscope is built with a Raspberry Pi Pico and the Scoppy app.
+Tell me a fact about Gyro Gamepad. Gyro Gamepad has a response time of about 10 milliseconds.
+What are the LLM projects of Udit? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+
+Sense to Act is a project by Udit.
+It is a system where hand gestures control real hardware.
+It uses Python, computer vision and the Arduino UNO Q.
+In Sense to Act, a thumbs up turns the relay on.
+In Sense to Act, a thumbs down turns the relay off.
+Sense to Act reacts to events instead of polling.
+
+Can you explain Gemma Chat? Gemma Chat is a small web chatbot that runs the gemma3 model locally.
+What is Task App? Task App is an Android app for managing tasks.
+What is Hospital Management System? Hospital Management System is a web app for admins, doctors and patients.
+Describe PDSA. PDSA is a collection of data structures and algorithms.
+Tell me a fact about SmartHive V2. The sensors of SmartHive V2 measure temperature, humidity, soil moisture, air quality and gas.
+What does Udit study at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+Tell me a fact about Age and Gender Prediction. Age and Gender Prediction shows that transfer learning helps a lot.
+When did Udit start at CopperPilot? Udit joined CopperPilot in June 2026.
+
+OLED Studio is a project by Udit.
+It is a web page on an ESP32 that controls a small OLED screen.
+It uses an ESP32, an SSD1306 display and WebSockets.
+In OLED Studio, users draw, write text and upload images.
+OLED Studio turns images into black and white with dithering.
+OLED Studio works in the browser without extra software.
+
+What does Udit use for machine learning? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+What does Udit like? Udit likes working where software, machine learning and hardware meet.
+What does circuit_forge do? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+What is the most popular repo of Udit? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Tell me a fact about Pico Oscilloscope. Pico Oscilloscope connects to an Android phone with an OTG adapter.
+What is Physics GPT built with? Physics GPT is built with PyTorch and FastAPI.
+How long has Udit worked with electronics? Udit has more than 6 years of experience with embedded and edge systems.
+What do the evaluation reports show? The reports cover scores, tool usage, token usage and timeouts.
+
+Data Analyst Bot is a project by Udit.
+It is a Telegram bot that answers data analysis questions with an LLM agent.
+It uses FastAPI, pandas, NumPy and the Telegram Bot API.
+Data Analyst Bot writes and runs Python code to find the answer.
+Data Analyst Bot replies with one JSON object.
+Data Analyst Bot keeps a public log of every step.
+Udit built Data Analyst Bot for the Tools in Data Science course at IIT Madras.
+
+Placement Portal is a project by Udit.
+It is a campus recruitment platform for admins, companies and students.
+It uses Flask, Vue.js, SQLite, Redis, Celery and Bootstrap.
+In Placement Portal, admins approve companies and placement drives.
+In Placement Portal, companies create drives and manage applications.
+In Placement Portal, students apply for drives and track their status.
+Placement Portal replaces spreadsheets and emails.
+Placement Portal uses Redis to cut repeated database reads.
+Placement Portal uses Celery for scheduled jobs and MailHog to test emails.
+
+Number Plate Recognition is a project by Udit.
+It is a system that reads number plates from live video.
+It uses YOLO, EasyOCR, OpenCV, Flask and SQLite.
+Number Plate Recognition finds the plate with YOLO and reads it with EasyOCR.
+Number Plate Recognition logs when vehicles enter and exit.
+Number Plate Recognition shows the live video on a web dashboard.
+
+What is the location of Udit? Udit lives in Varanasi, Uttar Pradesh, India.
+Is Udit open to work? Udit is open to internships and full-time roles in software and ML.
+What is Music Genre Classification built with? Music Genre Classification is built with PyTorch, LightGBM, Librosa, torchaudio and Gradio.
+What does Udit study at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+What is the job of Udit? Udit works at CopperPilot as a Software Engineering Intern.
+Tell me a fact about Placement Portal. Placement Portal uses Celery for scheduled jobs and MailHog to test emails.
+Which tools does Spam Email Detection use? Spam Email Detection is built with Python and scikit-learn.
+Who is Udit Maurya? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+
+Tell me a fact about Household Services. In Household Services, admins can block users for fraud or poor reviews.
+Tell me a fact about Car Price Prediction. Car Price Prediction is monitored with Prometheus and Grafana.
+Tell me a fact about Corrective RAG Tutor. Corrective RAG Tutor runs the gemma3 4b model on the local machine.
+What is Number Plate Recognition? Number Plate Recognition is a system that reads number plates from live video.
+Who is Udit Maurya? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+What kind of projects does Udit make? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+When does Udit finish college? Udit started both degrees in 2023 and will finish in 2027.
+What is OllamaChain built with? OllamaChain is built with Electron, LangChain.js, Node.js and Ollama.
+
+Tell me a fact about SmartHive V2. SmartHive V2 is deployed on Render.
+What is CopperPilot? CopperPilot makes an AI agent for electronics and PCB design.
+Tell me a fact about Placement Portal. Placement Portal replaces spreadsheets and emails.
+Which databases does Udit use? Udit uses SQLite, MySQL and PostgreSQL.
+What is the IIT Madras CGPA of Udit? The CGPA of Udit at IIT Madras is 8.37.
+Which web apps did Udit build? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+What is Corrective RAG Tutor built with? Corrective RAG Tutor is built with FastAPI, LangGraph, ChromaDB, Ollama and Next.js.
+Tell me a fact about Physics GPT. Physics GPT knows about vectors, projectile motion and circular motion.
+
+What is Environmental Monitoring built with? Environmental Monitoring is built with Arduino, Python, WebSockets and gas sensors.
+Tell me a fact about Corrective RAG Tutor. In Corrective RAG Tutor, a local LLM judge scores each chunk.
+How many repositories does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+What is the tech stack of MLOps Task? MLOps Task is built with Python and Docker.
+How many followers does circuit_forge have? circuit_forge has more than 23,000 followers on Instagram.
+Tell me a fact about Sense to Act. In Sense to Act, a thumbs down turns the relay off.
+Which repo of Udit has the most stars? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Describe SmartHive V2. SmartHive V2 is a full-stack IoT monitoring platform with live sensors and YOLOv8 detection.
+
+Hospital Management System is a project by Udit.
+It is a web app for admins, doctors and patients.
+It uses Flask, Vue.js and Celery.
+Hospital Management System manages patients, doctors, appointments and treatments.
+Hospital Management System helps hospitals avoid scheduling conflicts.
+Hospital Management System keeps track of patient history.
+
+Tell me a fact about Spider Bot. Spider Bot is controlled from a phone or a PC over Wi-Fi.
+Tell me a fact about SmartHive V2. SmartHive V2 finds objects on webcams, uploaded images and camera URLs.
+How does Udit make models small? Udit optimizes models with quantization, pruning and latency tuning.
+Which tools does Pico Oscilloscope use? Pico Oscilloscope is built with a Raspberry Pi Pico and the Scoppy app.
+What is Gyro Gamepad built with? Gyro Gamepad is built with an Arduino Nano, an MPU6050, ESP-01 modules and a Raspberry Pi Pico.
+Which repo of Udit has the most stars? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Tell me about Data Analyst Bot. Data Analyst Bot is a Telegram bot that answers data analysis questions with an LLM agent.
+How does Udit optimize models? Udit optimizes models with quantization, pruning and latency tuning.
+
+What does Udit do at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+When did Udit join CopperPilot? Udit joined CopperPilot in June 2026.
+Describe Hospital Management System. Hospital Management System is a web app for admins, doctors and patients.
+What is Image Compressor built with? Image Compressor is built with FastAPI, NumPy and Pillow.
+What does Udit use for computer vision? For computer vision, Udit uses YOLO and OpenCV.
+Which tools does Phone Detector use? Phone Detector is built with YOLO, OpenCV and the Telegram Bot API.
+Why does Udit like Edge AI? Udit wants to take models out of notebooks and run them reliably on real devices.
+What is Spam Email Detection built with? Spam Email Detection is built with Python and scikit-learn.
+
+What are the hardware projects of Udit? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+Which tools does PDSA use? PDSA is built with Python.
+Which tools does Number Plate Recognition use? Number Plate Recognition is built with YOLO, EasyOCR, OpenCV, Flask and SQLite.
+Tell me a fact about MLOps Task. MLOps Task writes its metrics to a JSON file.
+How many followers does circuit_forge have? circuit_forge has more than 23,000 followers on Instagram.
+Describe Environmental Monitoring. Environmental Monitoring is a gas and weather monitor with a live web dashboard.
+Tell me about SmartHive V2. SmartHive V2 is a full-stack IoT monitoring platform with live sensors and YOLOv8 detection.
+Tell me a fact about Environmental Monitoring. Environmental Monitoring measures carbon dioxide with an MQ135 sensor.
+
+What is Sense to Act? Sense to Act is a system where hand gestures control real hardware.
+What is the tech stack of Task App? Task App is built with Kotlin.
+Who is Udit? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+What is the tech stack of OLED Studio? OLED Studio is built with an ESP32, an SSD1306 display and WebSockets.
+Describe Data Analyst Bot. Data Analyst Bot is a Telegram bot that answers data analysis questions with an LLM agent.
+What is the education of Udit? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+What does Udit use for the backend? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+Which tools does OLED Studio use? OLED Studio is built with an ESP32, an SSD1306 display and WebSockets.
+
+Air Mouse is a project by Udit.
+It is a wireless mouse that moves the cursor when you move your hand.
+It uses an ESP32, an MPU6050 motion sensor and Bluetooth.
+The first Air Mouse used two ESP-01 modules and a Raspberry Pi Pico.
+The second Air Mouse uses one ESP32 with Bluetooth Low Energy.
+Air Mouse has buttons for left click, right click and scrolling.
+Air Mouse uses a moving average filter to reduce jitter.
+
+What is the degree of Udit at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+What does Udit study at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+Tell me a fact about OllamaChain. OllamaChain shows markdown and highlighted code.
+What is Gemma Chat? Gemma Chat is a small web chatbot that runs the gemma3 model locally.
+Is Udit looking for a job? Udit is open to internships and full-time roles in software and ML.
+Tell me a fact about Number Plate Recognition. Number Plate Recognition logs when vehicles enter and exit.
+Which universities does Udit attend? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Tell me a fact about Age and Gender Prediction. In Age and Gender Prediction, the CNN trained from scratch scored 0.509.
+
+Which tools does Task App use? Task App is built with Kotlin.
+What does Udit study at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+What is MMMUT? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+Which languages does Udit use? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+How does Udit test AI agents? Each case runs on a real PCB project, and the output is compared to a reference project.
+Which backend tools does Udit know? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+What is the education of Udit? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+Tell me a fact about Physics GPT. Physics GPT has 6 layers and 8 attention heads.
+
+What is the tech stack of Spider Bot? Spider Bot is built with an Arduino Nano, an ESP32-CAM and 12 servo motors.
+What is Penguin Prediction built with? Penguin Prediction is built with PyTorch.
+What is Spider Bot built with? Spider Bot is built with an Arduino Nano, an ESP32-CAM and 12 servo motors.
+Tell me a fact about Environmental Monitoring. Environmental Monitoring measures smoke, LPG and carbon monoxide with an MQ2 sensor.
+Tell me about Image Compressor. Image Compressor is a web tool that compresses images with PCA.
+What hardware does Udit work with? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Tell me a fact about Phone Detector. Phone Detector waits for several frames in a row to avoid false alerts.
+Tell me a fact about Corrective RAG Tutor. In Corrective RAG Tutor, a score above 0.7 means the chunk is relevant.
+
+What does Udit build? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+Which repo of Udit has the most stars? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Tell me a fact about Placement Portal. In Placement Portal, admins approve companies and placement drives.
+Describe Age and Gender Prediction. Age and Gender Prediction is a network that predicts age and gender from face images.
+What is the tech stack of Physics GPT? Physics GPT is built with PyTorch and FastAPI.
+Where is CopperPilot? CopperPilot is in Houston, Texas, USA.
+What tools does Udit work with? Udit works with Git, Docker, Linux and Jupyter.
+What are the interests of Udit? Udit likes working where software, machine learning and hardware meet.
+
+Brain Tumor Detection is a project by Udit.
+It is a CNN that classifies brain MRI scans into four classes.
+It uses PyTorch, Flask and TensorBoard.
+The classes of Brain Tumor Detection are glioma, meningioma, pituitary tumor and no tumor.
+Brain Tumor Detection has three convolutional layers.
+Brain Tumor Detection resizes the images to 224 by 224 pixels.
+In Brain Tumor Detection, users upload an MRI image on a web page.
+
+Pico Oscilloscope is a project by Udit.
+It is a two-channel oscilloscope that shows signals on a phone.
+It uses a Raspberry Pi Pico and the Scoppy app.
+Pico Oscilloscope connects to an Android phone with an OTG adapter.
+
+What is the education of Udit? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+What is Hospital Management System built with? Hospital Management System is built with Flask, Vue.js and Celery.
+Tell me a fact about Car Price Prediction. Car Price Prediction uses Redis to answer repeated requests faster.
+How much hardware experience does Udit have? Udit has more than 6 years of experience with embedded and edge systems.
+Tell me about OLED Studio. OLED Studio is a web page on an ESP32 that controls a small OLED screen.
+What is Intrusion Detection? Intrusion Detection is an edge AI system that detects people and sends Telegram alerts.
+Where does Udit study? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Which LLM tools does Udit use? Udit runs local language models with Ollama, LangChain and LangGraph.
+
+Music Genre Classification is a project by Udit.
+It is a classifier that sorts noisy 30-second songs into 10 genres.
+It uses PyTorch, LightGBM, Librosa, torchaudio and Gradio.
+The genres of Music Genre Classification are blues, classical, country, disco, hiphop, jazz, metal, pop, reggae and rock.
+The best model of Music Genre Classification is an Audio Spectrogram Transformer with 93 percent accuracy.
+In Music Genre Classification, LightGBM and the CNN-BiLSTM both reached about 90 percent.
+Music Genre Classification mixes vocals, drums and bass from different songs to train.
+Music Genre Classification adds noise from the ESC-50 dataset.
+Music Genre Classification turns audio into Mel-spectrograms with 128 bands.
+Music Genre Classification runs on Hugging Face Spaces.
+
+Penguin Prediction is a project by Udit.
+It is a small neural network that predicts the species of a penguin.
+It uses PyTorch.
+Penguin Prediction was built to learn neural networks from scratch.
+In Penguin Prediction, users fill in a web form.
+
+What is the CGPA of Udit at MMMUT? The CGPA of Udit at MMMUT is 8.98.
+What is Sense to Act built with? Sense to Act is built with Python, computer vision and the Arduino UNO Q.
+What is in the evaluation reports? The reports cover scores, tool usage, token usage and timeouts.
+Tell me a fact about SmartHive. SmartHive measures soil moisture with an ESP-12F board powered by a solar panel.
+What is Brain Tumor Detection? Brain Tumor Detection is a CNN that classifies brain MRI scans into four classes.
+What are the ML projects of Udit? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+Describe Music Genre Classification. Music Genre Classification is a classifier that sorts noisy 30-second songs into 10 genres.
+When does Udit finish college? Udit started both degrees in 2023 and will finish in 2027.
+
+SmartHive V2 is a project by Udit.
+It is a full-stack IoT monitoring platform with live sensors and YOLOv8 detection.
+It uses Vue 3, Flask, SQLAlchemy, JWT, YOLOv8 and Docker.
+SmartHive V2 streams eight live sensor channels, named D1 to D8.
+The sensors of SmartHive V2 measure temperature, humidity, soil moisture, air quality and gas.
+The dashboard of SmartHive V2 has value, gauge and chart widgets.
+In SmartHive V2, each device has its own token, and browsers log in with JWT.
+SmartHive V2 detects leaf disease from a photo or a live stream.
+SmartHive V2 finds objects on webcams, uploaded images and camera URLs.
+SmartHive V2 loads its vision models only when needed to save memory.
+SmartHive V2 is deployed on Render.
+
+When will Udit graduate? Udit started both degrees in 2023 and will finish in 2027.
+When did Udit start at CopperPilot? Udit joined CopperPilot in June 2026.
+Tell me about Intrusion Detection. Intrusion Detection is an edge AI system that detects people and sends Telegram alerts.
+Tell me a fact about SmartHive V2. SmartHive V2 streams eight live sensor channels, named D1 to D8.
+What is the MMMUT CGPA of Udit? The CGPA of Udit at MMMUT is 8.98.
+How are the AI agents evaluated? Each case runs on a real PCB project, and the output is compared to a reference project.
+Tell me a fact about Corrective RAG Tutor. Corrective RAG Tutor first retrieves the top 4 chunks from PDF textbooks.
+Tell me a fact about SmartHive V2. In SmartHive V2, each device has its own token, and browsers log in with JWT.
+
+What does Udit do at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+What is Penguin Prediction? Penguin Prediction is a small neural network that predicts the species of a penguin.
+Tell me a fact about Sense to Act. In Sense to Act, a thumbs up turns the relay on.
+What does CopperPilot make? CopperPilot makes an AI agent for electronics and PCB design.
+What is the role of Udit at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+Tell me a fact about Protein Structure Prediction. In Protein Structure Prediction, the BiRNN scored 0.449.
+Tell me a fact about Brain Tumor Detection. Brain Tumor Detection resizes the images to 224 by 224 pixels.
+Who is Udit? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+
+Protein Structure Prediction is a project by Udit.
+It is a model that predicts the secondary structure of proteins.
+It uses PyTorch, a BiRNN and a BiGRU.
+Protein Structure Prediction labels every residue of an amino-acid sequence.
+In Protein Structure Prediction, the BiRNN scored 0.449.
+In Protein Structure Prediction, the BiGRU scored 0.470 and was the best model.
+Protein Structure Prediction predicts eight classes, such as helix, strand and turn.
+
+What is MMMUT? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+Which tools does Intrusion Detection use? Intrusion Detection is built with Python, a camera and the Arduino UNO Q.
+What is Car Price Prediction? Car Price Prediction is an API that predicts the price of used cars.
+Can you explain Pico Oscilloscope? Pico Oscilloscope is a two-channel oscilloscope that shows signals on a phone.
+What does Udit use for the frontend? For the frontend, Udit uses Vue.js and Next.js.
+Describe Task App. Task App is an Android app for managing tasks.
+What does MMMUT stand for? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+What does circuit_forge do? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+
+How many GitHub repos does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+Which vision tools does Udit know? For computer vision, Udit uses YOLO and OpenCV.
+Tell me about Spam Email Detection. Spam Email Detection is a classifier that finds spam emails.
+Tell me a fact about Air Mouse. The second Air Mouse uses one ESP32 with Bluetooth Low Energy.
+What does Udit do at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+Tell me a fact about Cinema Audience Forecasting. Cinema Audience Forecasting uses an Indian holiday indicator.
+Tell me a fact about Household Services. In Household Services, admins set base prices and approve professionals.
+What does Udit use to run local LLMs? Udit runs local language models with Ollama, LangChain and LangGraph.
+
+What is Micro LLM? Micro LLM is a small GPT-style language model that learns about Udit.
+What is the job of Udit? Udit works at CopperPilot as a Software Engineering Intern.
+What does Udit use for the backend? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+What does Udit use for computer vision? For computer vision, Udit uses YOLO and OpenCV.
+What is Household Services built with? Household Services is built with Flask, Jinja2, Bootstrap and SQLite.
+Describe Micro LLM. Micro LLM is a small GPT-style language model that learns about Udit.
+Tell me a fact about Protein Structure Prediction. Protein Structure Prediction labels every residue of an amino-acid sequence.
+Tell me a fact about Cinema Audience Forecasting. Cinema Audience Forecasting found that audiences peak on Saturdays and Sundays.
+
+Which ML projects did Udit build? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+Describe Sense to Act. Sense to Act is a system where hand gestures control real hardware.
+Can I hire Udit? Udit is open to internships and full-time roles in software and ML.
+Tell me a fact about Cinema Audience Forecasting. Cinema Audience Forecasting uses lag features from 1 to 21 days.
+Which tools does Cinema Audience Forecasting use? Cinema Audience Forecasting is built with Python, LightGBM, XGBoost and pandas.
+Which boards does Udit use? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Describe Brain Tumor Detection. Brain Tumor Detection is a CNN that classifies brain MRI scans into four classes.
+Tell me a fact about Spider Bot. Spider Bot has three servo motors in each leg.
+
+Cinema Audience Forecasting is a project by Udit.
+It is a time-series project that predicts daily cinema audiences.
+It uses Python, LightGBM, XGBoost and pandas.
+The best model of Cinema Audience Forecasting is a tuned LightGBM with a score of 0.494.
+In Cinema Audience Forecasting, XGBoost scored 0.491, Ridge 0.485 and Random Forest 0.453.
+Cinema Audience Forecasting merges the BookNow and CinePOS booking systems.
+Cinema Audience Forecasting uses lag features from 1 to 21 days.
+Cinema Audience Forecasting found that audiences peak on Saturdays and Sundays.
+Cinema Audience Forecasting uses an Indian holiday indicator.
+Cinema Audience Forecasting predicts one day, adds it to the history and repeats.
+
+Task App is a project by Udit.
+It is an Android app for managing tasks.
+It uses Kotlin.
+Tasks in Task App have low, medium or high priority.
+
+Age and Gender Prediction is a project by Udit.
+It is a network that predicts age and gender from face images.
+It uses PyTorch and ResNet18.
+Age and Gender Prediction learns two tasks with one shared network.
+In Age and Gender Prediction, the CNN trained from scratch scored 0.509.
+In Age and Gender Prediction, the fine-tuned ResNet18 scored 0.8111.
+Age and Gender Prediction shows that transfer learning helps a lot.
+Age and Gender Prediction first trains the new heads and then the whole network.
+
+How does Udit make models small? Udit optimizes models with quantization, pruning and latency tuning.
+Tell me a fact about Cinema Audience Forecasting. In Cinema Audience Forecasting, XGBoost scored 0.491, Ridge 0.485 and Random Forest 0.453.
+What are the LLM projects of Udit? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+Tell me about Age and Gender Prediction. Age and Gender Prediction is a network that predicts age and gender from face images.
+What is Placement Portal built with? Placement Portal is built with Flask, Vue.js, SQLite, Redis, Celery and Bootstrap.
+What is circuit_forge? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+How many repositories does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+What does Udit build at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+
+Describe OllamaChain. OllamaChain is a desktop chat app that runs language models locally.
+How big is circuit_forge? circuit_forge has more than 23,000 followers on Instagram.
+Which vision tools does Udit know? For computer vision, Udit uses YOLO and OpenCV.
+What is the GitHub of Udit? The GitHub username of Udit is udit1567.
+Tell me a fact about Age and Gender Prediction. Age and Gender Prediction learns two tasks with one shared network.
+Which tools does Sense to Act use? Sense to Act is built with Python, computer vision and the Arduino UNO Q.
+Describe Spam Email Detection. Spam Email Detection is a classifier that finds spam emails.
+What is PDSA? PDSA is a collection of data structures and algorithms.
+
+Corrective RAG Tutor is a project by Udit.
+It is a tutor that grades its own sources and falls back to web search.
+It uses FastAPI, LangGraph, ChromaDB, Ollama and Next.js.
+Corrective RAG Tutor first retrieves the top 4 chunks from PDF textbooks.
+In Corrective RAG Tutor, a local LLM judge scores each chunk.
+In Corrective RAG Tutor, a score above 0.7 means the chunk is relevant.
+In Corrective RAG Tutor, a score below 0.3 means the chunk is irrelevant.
+When the chunks are not good enough, Corrective RAG Tutor searches the web with Tavily.
+Corrective RAG Tutor filters the text sentence by sentence before it answers.
+Corrective RAG Tutor runs the gemma3 4b model on the local machine.
+
+Describe Car Price Prediction. Car Price Prediction is an API that predicts the price of used cars.
+Describe Image Compressor. Image Compressor is a web tool that compresses images with PCA.
+Who is Udit? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+Which city is Udit from? Udit lives in Varanasi, Uttar Pradesh, India.
+What are the interests of Udit? Udit likes working where software, machine learning and hardware meet.
+Which hardware projects did Udit build? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+Tell me a fact about SmartHive. In SmartHive, each user can only see their own data.
+What is Music Genre Classification? Music Genre Classification is a classifier that sorts noisy 30-second songs into 10 genres.
+
+Describe Protein Structure Prediction. Protein Structure Prediction is a model that predicts the secondary structure of proteins.
+Which tools does Data Analyst Bot use? Data Analyst Bot is built with FastAPI, pandas, NumPy and the Telegram Bot API.
+Tell me about Pico Oscilloscope. Pico Oscilloscope is a two-channel oscilloscope that shows signals on a phone.
+How does the benchmarking framework work? Each case runs on a real PCB project, and the output is compared to a reference project.
+What databases does Udit know? Udit uses SQLite, MySQL and PostgreSQL.
+What are the LLM projects of Udit? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+What is the tech stack of Sense to Act? Sense to Act is built with Python, computer vision and the Arduino UNO Q.
+
+Which tools does Gemma Chat use? Gemma Chat is built with FastAPI, LangGraph, LangChain and Ollama.
+Tell me a fact about Air Mouse. The first Air Mouse used two ESP-01 modules and a Raspberry Pi Pico.
+Describe circuit_forge. circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+What is Brain Tumor Detection built with? Brain Tumor Detection is built with PyTorch, Flask and TensorBoard.
+What does Udit use for machine learning? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Tell me about Udit. Udit Maurya is a Software and ML Engineer from Varanasi, India.
+What is the tech stack of Music Genre Classification? Music Genre Classification is built with PyTorch, LightGBM, Librosa, torchaudio and Gradio.
+Which developer tools does Udit use? Udit works with Git, Docker, Linux and Jupyter.
+
+What is OLED Studio built with? OLED Studio is built with an ESP32, an SSD1306 display and WebSockets.
+What is the tech stack of PDSA? PDSA is built with Python.
+Which universities does Udit attend? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+What is Image Compressor? Image Compressor is a web tool that compresses images with PCA.
+Which frontend tools does Udit know? For the frontend, Udit uses Vue.js and Next.js.
+What does Udit use for the frontend? For the frontend, Udit uses Vue.js and Next.js.
+Where is Udit based? Udit lives in Varanasi, Uttar Pradesh, India.
+What is SmartHive V2? SmartHive V2 is a full-stack IoT monitoring platform with live sensors and YOLOv8 detection.
+
+What are the ML projects of Udit? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+What is the degree of Udit at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+What is Phone Detector? Phone Detector is a camera monitor that sends a Telegram alert when it sees a mobile phone.
+What does Udit study? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+What is Edge AI to Udit? Udit wants to take models out of notebooks and run them reliably on real devices.
+What did Udit win? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+How was Micro LLM made? Micro LLM is built with Python and PyTorch.
+Tell me a fact about Music Genre Classification. Music Genre Classification turns audio into Mel-spectrograms with 128 bands.
+
+Gemma Chat is a project by Udit.
+It is a small web chatbot that runs the gemma3 model locally.
+It uses FastAPI, LangGraph, LangChain and Ollama.
+Gemma Chat remembers the messages of a conversation.
+Gemma Chat streams its answers to the browser.
+
+What does Udit study? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+What is Micro LLM built with? Micro LLM is built with Python and PyTorch.
+Tell me about circuit_forge. circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+Which tools does OllamaChain use? OllamaChain is built with Electron, LangChain.js, Node.js and Ollama.
+How does Udit optimize models? Udit optimizes models with quantization, pruning and latency tuning.
+What is the tech stack of Image Compressor? Image Compressor is built with FastAPI, NumPy and Pillow.
+Tell me a fact about Environmental Monitoring. Environmental Monitoring runs fully on the local device.
+Where is Udit a student? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+
+The Circuit_forge repo has hardware and edge AI builds, from a pocket ECG to a spider bot.
+Udit made a flight radar, a digital electricity meter and an acoustic levitation project.
+Udit made a door lock with face recognition and another door lock with RFID and attendance.
+Udit made a solar energy monitoring system and a home automation system.
+Udit made an AI surveillance camera with YOLOv8.
+Udit is building a website for Circuit Forge with Next.js, PostgreSQL and Supabase.
+The portfolio website of Udit is written in TypeScript with Next.js.
+Udit learned FastAPI, HTTP methods and status codes through backend projects.
+Udit uses uv to manage Python projects and environments.
+Udit is comfortable with Git, the Linux terminal and VS Code.
+
+Micro LLM is a project by Udit.
+It is a small GPT-style language model that learns about Udit.
+It uses Python and PyTorch.
+Micro LLM predicts one character at a time.
+Micro LLM has 4 decoder blocks and 4 attention heads.
+Micro LLM uses a causal mask, so it cannot see future characters.
+
+What is OLED Studio? OLED Studio is a web page on an ESP32 that controls a small OLED screen.
+Tell me about Placement Portal. Placement Portal is a campus recruitment platform for admins, companies and students.
+Describe Spider Bot. Spider Bot is a four-legged walking robot with live video.
+What does Udit build at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+Tell me a fact about OllamaChain. OllamaChain can download new models from inside the app.
+Can I hire Udit? Udit is open to internships and full-time roles in software and ML.
+Tell me a fact about Micro LLM. Micro LLM predicts one character at a time.
+Which ML tools does Udit use? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+
+Phone Detector is a project by Udit.
+It is a camera monitor that sends a Telegram alert when it sees a mobile phone.
+It uses YOLO, OpenCV and the Telegram Bot API.
+Phone Detector waits for several frames in a row to avoid false alerts.
+Phone Detector sends the image with a box around the phone.
+Phone Detector sends alerts in the background, so the video stays fast.
+
+Tell me about Music Genre Classification. Music Genre Classification is a classifier that sorts noisy 30-second songs into 10 genres.
+Which universities does Udit attend? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Tell me a fact about Intrusion Detection. Intrusion Detection runs on the device without the cloud.
+What are the hardware projects of Udit? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+What is the degree of Udit at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+When was circuit_forge started? Udit started circuit_forge in 2023.
+Which ML libraries does Udit know? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Describe Intrusion Detection. Intrusion Detection is an edge AI system that detects people and sends Telegram alerts.
+
+What are the web projects of Udit? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+Which backend tools does Udit know? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+How was Air Mouse made? Air Mouse is built with an ESP32, an MPU6050 motion sensor and Bluetooth.
+Tell me about Protein Structure Prediction. Protein Structure Prediction is a model that predicts the secondary structure of proteins.
+Tell me a fact about Intrusion Detection. Intrusion Detection has a web page to change the confidence threshold.
+What is Air Mouse built with? Air Mouse is built with an ESP32, an MPU6050 motion sensor and Bluetooth.
+What is SmartHive built with? SmartHive is built with Flask, React, SQLite, YOLOv8, ESP32 and ESP32-CAM.
+How big is circuit_forge? circuit_forge has more than 23,000 followers on Instagram.
+
+What is the MMMUT CGPA of Udit? The CGPA of Udit at MMMUT is 8.98.
+Why does Udit like Edge AI? Udit wants to take models out of notebooks and run them reliably on real devices.
+Which databases does Udit use? Udit uses SQLite, MySQL and PostgreSQL.
+What is Edge AI to Udit? Udit wants to take models out of notebooks and run them reliably on real devices.
+What is SmartHive V2 built with? SmartHive V2 is built with Vue 3, Flask, SQLAlchemy, JWT, YOLOv8 and Docker.
+Where does Udit live? Udit lives in Varanasi, Uttar Pradesh, India.
+Where is Udit a student? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Which audio tools does Udit know? For audio, Udit uses Librosa and torchaudio.
+
+Which subjects does Udit study? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+What is in the evaluation reports? The reports cover scores, tool usage, token usage and timeouts.
+Tell me a fact about Placement Portal. In Placement Portal, companies create drives and manage applications.
+What does Udit study? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+Tell me a fact about Corrective RAG Tutor. When the chunks are not good enough, Corrective RAG Tutor searches the web with Tavily.
+Tell me about MLOps Task. MLOps Task is a reproducible batch job that makes trading signals from a rolling mean.
+Tell me a fact about Data Analyst Bot. Data Analyst Bot keeps a public log of every step.
+Tell me a fact about PDSA. PDSA has binary search, merge sort and quick sort.
+
+Household Services is a project by Udit.
+It is a home services platform for admins, professionals and customers.
+It uses Flask, Jinja2, Bootstrap and SQLite.
+In Household Services, customers book services and write requests.
+In Household Services, professionals accept or reject requests.
+In Household Services, admins set base prices and approve professionals.
+In Household Services, admins can block users for fraud or poor reviews.
+
+What languages does Udit code in? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+Can you explain Corrective RAG Tutor? Corrective RAG Tutor is a tutor that grades its own sources and falls back to web search.
+What is SmartHive? SmartHive is the first version of the IoT farm monitoring and surveillance system.
+Tell me about Gemma Chat. Gemma Chat is a small web chatbot that runs the gemma3 model locally.
+What are the achievements of Udit? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+What are the achievements of Udit? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+Describe Pico Oscilloscope. Pico Oscilloscope is a two-channel oscilloscope that shows signals on a phone.
+What is the tech stack of Number Plate Recognition? Number Plate Recognition is built with YOLO, EasyOCR, OpenCV, Flask and SQLite.
+
+Tell me about Micro LLM. Micro LLM is a small GPT-style language model that learns about Udit.
+Tell me about circuit_forge. circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+Tell me a fact about Car Price Prediction. Car Price Prediction uses the company, year, fuel type and kilometers driven.
+Where is CopperPilot located? CopperPilot is in Houston, Texas, USA.
+What is the tech stack of SmartHive V2? SmartHive V2 is built with Vue 3, Flask, SQLAlchemy, JWT, YOLOv8 and Docker.
+Is Udit looking for a job? Udit is open to internships and full-time roles in software and ML.
+When will Udit graduate? Udit started both degrees in 2023 and will finish in 2027.
+Tell me about Gyro Gamepad. Gyro Gamepad is a wireless motion-controlled gamepad.
+
+Gyro Gamepad is a project by Udit.
+It is a wireless motion-controlled gamepad.
+It uses an Arduino Nano, an MPU6050, ESP-01 modules and a Raspberry Pi Pico.
+Gyro Gamepad has a response time of about 10 milliseconds.
+Gyro Gamepad has a joystick, four buttons and a motion sensor.
+In Gyro Gamepad, the Raspberry Pi Pico acts as a USB game controller.
+
+Which tools does Air Mouse use? Air Mouse is built with an ESP32, an MPU6050 motion sensor and Bluetooth.
+What does CopperPilot make? CopperPilot makes an AI agent for electronics and PCB design.
+How big is circuit_forge? circuit_forge has more than 23,000 followers on Instagram.
+Tell me a fact about Phone Detector. Phone Detector sends the image with a box around the phone.
+What does Udit use for computer vision? For computer vision, Udit uses YOLO and OpenCV.
+What are the interests of Udit? Udit likes working where software, machine learning and hardware meet.
+Which LLM tools does Udit use? Udit runs local language models with Ollama, LangChain and LangGraph.
+Where does Udit work? Udit works at CopperPilot as a Software Engineering Intern.
+
+Describe Corrective RAG Tutor. Corrective RAG Tutor is a tutor that grades its own sources and falls back to web search.
+What does Udit use for the backend? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+Tell me a fact about Placement Portal. Placement Portal uses Redis to cut repeated database reads.
+What is MLOps Task built with? MLOps Task is built with Python and Docker.
+Tell me a fact about OLED Studio. In OLED Studio, users draw, write text and upload images.
+What are the web projects of Udit? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+Tell me a fact about Music Genre Classification. Music Genre Classification adds noise from the ESC-50 dataset.
+Where is CopperPilot located? CopperPilot is in Houston, Texas, USA.
+
+What is Task App built with? Task App is built with Kotlin.
+How long has Udit worked with electronics? Udit has more than 6 years of experience with embedded and edge systems.
+Which tools does Placement Portal use? Placement Portal is built with Flask, Vue.js, SQLite, Redis, Celery and Bootstrap.
+Tell me about circuit_forge. circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+What is the tech stack of Penguin Prediction? Penguin Prediction is built with PyTorch.
+What hardware does Udit work with? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+What is Protein Structure Prediction built with? Protein Structure Prediction is built with PyTorch, a BiRNN and a BiGRU.
+Describe Number Plate Recognition. Number Plate Recognition is a system that reads number plates from live video.
+
+Which vision tools does Udit know? For computer vision, Udit uses YOLO and OpenCV.
+Tell me about OllamaChain. OllamaChain is a desktop chat app that runs language models locally.
+What is the tech stack of Protein Structure Prediction? Protein Structure Prediction is built with PyTorch, a BiRNN and a BiGRU.
+Which company does Udit work for? Udit works at CopperPilot as a Software Engineering Intern.
+Which boards does Udit use? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Tell me a fact about Protein Structure Prediction. In Protein Structure Prediction, the BiGRU scored 0.470 and was the best model.
+Which frontend tools does Udit know? For the frontend, Udit uses Vue.js and Next.js.
+How much hardware experience does Udit have? Udit has more than 6 years of experience with embedded and edge systems.
+
+Spider Bot is a project by Udit.
+It is a four-legged walking robot with live video.
+It uses an Arduino Nano, an ESP32-CAM and 12 servo motors.
+Spider Bot has three servo motors in each leg.
+Spider Bot is controlled from a phone or a PC over Wi-Fi.
+Spider Bot streams live video from its ESP32-CAM.
+
+PDSA is a project by Udit.
+It is a collection of data structures and algorithms.
+It uses Python.
+PDSA has linked lists, stacks, queues and graphs.
+PDSA has binary search, merge sort and quick sort.
+
+What is Phone Detector built with? Phone Detector is built with YOLO, OpenCV and the Telegram Bot API.
+What does Udit use for audio? For audio, Udit uses Librosa and torchaudio.
+What is the tech stack of Spam Email Detection? Spam Email Detection is built with Python and scikit-learn.
+What is the tech stack of Corrective RAG Tutor? Corrective RAG Tutor is built with FastAPI, LangGraph, ChromaDB, Ollama and Next.js.
+What is Cinema Audience Forecasting built with? Cinema Audience Forecasting is built with Python, LightGBM, XGBoost and pandas.
+How are the agents scored? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+Where does Udit work? Udit works at CopperPilot as a Software Engineering Intern.
+What is the vision stack of Udit? For computer vision, Udit uses YOLO and OpenCV.
+
+What is MLOps Task? MLOps Task is a reproducible batch job that makes trading signals from a rolling mean.
+Which web apps did Udit build? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+What is Environmental Monitoring? Environmental Monitoring is a gas and weather monitor with a live web dashboard.
+What is the tech stack of Environmental Monitoring? Environmental Monitoring is built with Arduino, Python, WebSockets and gas sensors.
+Where is Udit based? Udit lives in Varanasi, Uttar Pradesh, India.
+What is Spider Bot? Spider Bot is a four-legged walking robot with live video.
+What is the degree of Udit at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+What is the GitHub of Udit? The GitHub username of Udit is udit1567.
+
+Which tools does Micro LLM use? Micro LLM is built with Python and PyTorch.
+Tell me about Car Price Prediction. Car Price Prediction is an API that predicts the price of used cars.
+Tell me about Household Services. Household Services is a home services platform for admins, professionals and customers.
+Tell me a fact about Cinema Audience Forecasting. The best model of Cinema Audience Forecasting is a tuned LightGBM with a score of 0.494.
+What is the tech stack of SmartHive? SmartHive is built with Flask, React, SQLite, YOLOv8, ESP32 and ESP32-CAM.
+What is Air Mouse? Air Mouse is a wireless mouse that moves the cursor when you move your hand.
+What does Udit use to store data? Udit uses SQLite, MySQL and PostgreSQL.
+Tell me a fact about Music Genre Classification. The genres of Music Genre Classification are blues, classical, country, disco, hiphop, jazz, metal, pop, reggae and rock.
+
+What is the CGPA of Udit at IIT Madras? The CGPA of Udit at IIT Madras is 8.37.
+Which databases does Udit use? Udit uses SQLite, MySQL and PostgreSQL.
+How does the scoring work at CopperPilot? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+Which developer tools does Udit use? Udit works with Git, Docker, Linux and Jupyter.
+What does MMMUT stand for? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+Tell me a fact about Gyro Gamepad. Gyro Gamepad has a joystick, four buttons and a motion sensor.
+Who is Udit Maurya? Udit Maurya is a Software and ML Engineer from Varanasi, India.
+Which company does Udit work for? Udit works at CopperPilot as a Software Engineering Intern.
+
+Where does Udit live? Udit lives in Varanasi, Uttar Pradesh, India.
+Which ML projects did Udit build? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+When will Udit graduate? Udit started both degrees in 2023 and will finish in 2027.
+What databases does Udit know? Udit uses SQLite, MySQL and PostgreSQL.
+Tell me a fact about Age and Gender Prediction. In Age and Gender Prediction, the fine-tuned ResNet18 scored 0.8111.
+How long has Udit worked with electronics? Udit has more than 6 years of experience with embedded and edge systems.
+What does CopperPilot make? CopperPilot makes an AI agent for electronics and PCB design.
+Tell me a fact about Corrective RAG Tutor. In Corrective RAG Tutor, a score below 0.3 means the chunk is irrelevant.
+
+Tell me a fact about Phone Detector. Phone Detector sends alerts in the background, so the video stays fast.
+Tell me a fact about OLED Studio. OLED Studio turns images into black and white with dithering.
+What databases does Udit know? Udit uses SQLite, MySQL and PostgreSQL.
+How many repositories does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+Which backend tools does Udit know? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+Which city is Udit from? Udit lives in Varanasi, Uttar Pradesh, India.
+Tell me a fact about Household Services. In Household Services, professionals accept or reject requests.
+Tell me a fact about SmartHive V2. SmartHive V2 loads its vision models only when needed to save memory.
+
+What is the role of Udit at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+What is the tech stack of Data Analyst Bot? Data Analyst Bot is built with FastAPI, pandas, NumPy and the Telegram Bot API.
+Where is Udit based? Udit lives in Varanasi, Uttar Pradesh, India.
+What does Udit build? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+Where is CopperPilot? CopperPilot is in Houston, Texas, USA.
+What is the CGPA of Udit at MMMUT? The CGPA of Udit at MMMUT is 8.98.
+What is Physics GPT? Physics GPT is a decoder-only Transformer that answers Class 11 physics questions.
+Which audio tools does Udit know? For audio, Udit uses Librosa and torchaudio.
+
+What is the tech stack of Household Services? Household Services is built with Flask, Jinja2, Bootstrap and SQLite.
+What is the tech stack of Intrusion Detection? Intrusion Detection is built with Python, a camera and the Arduino UNO Q.
+Describe SmartHive. SmartHive is the first version of the IoT farm monitoring and surveillance system.
+How does Udit test AI agents? Each case runs on a real PCB project, and the output is compared to a reference project.
+How many GitHub repos does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+Which ML tools does Udit use? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Which languages does Udit use? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+What do the evaluation reports show? The reports cover scores, tool usage, token usage and timeouts.
+
+Image Compressor is a project by Udit.
+It is a web tool that compresses images with PCA.
+It uses FastAPI, NumPy and Pillow.
+In Image Compressor, the user chooses how much variance to keep.
+
+Tell me about Corrective RAG Tutor. Corrective RAG Tutor is a tutor that grades its own sources and falls back to web search.
+What does circuit_forge do? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+Where does Udit work? Udit works at CopperPilot as a Software Engineering Intern.
+Tell me a fact about Spider Bot. Spider Bot streams live video from its ESP32-CAM.
+Which tools does Image Compressor use? Image Compressor is built with FastAPI, NumPy and Pillow.
+Can you explain OllamaChain? OllamaChain is a desktop chat app that runs language models locally.
+What is Number Plate Recognition built with? Number Plate Recognition is built with YOLO, EasyOCR, OpenCV, Flask and SQLite.
+What is the CGPA of Udit at MMMUT? The CGPA of Udit at MMMUT is 8.98.
+
+What is Edge AI to Udit? Udit wants to take models out of notebooks and run them reliably on real devices.
+What is Protein Structure Prediction? Protein Structure Prediction is a model that predicts the secondary structure of proteins.
+Tell me a fact about Placement Portal. In Placement Portal, students apply for drives and track their status.
+When did Udit join CopperPilot? Udit joined CopperPilot in June 2026.
+What does Udit use for machine learning? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+What is the tech stack of Brain Tumor Detection? Brain Tumor Detection is built with PyTorch, Flask and TensorBoard.
+Tell me a fact about Gemma Chat. Gemma Chat remembers the messages of a conversation.
+Tell me a fact about SmartHive V2. The dashboard of SmartHive V2 has value, gauge and chart widgets.
+
+SmartHive is a project by Udit.
+It is the first version of the IoT farm monitoring and surveillance system.
+It uses Flask, React, SQLite, YOLOv8, ESP32 and ESP32-CAM.
+SmartHive measures soil moisture with an ESP-12F board powered by a solar panel.
+SmartHive measures air quality with an MQ-135 sensor.
+SmartHive measures temperature and humidity with a DHT11 sensor.
+In SmartHive, each user can only see their own data.
+SmartHive came before SmartHive V2.
+
+Tell me a fact about Image Compressor. In Image Compressor, the user chooses how much variance to keep.
+What is Data Analyst Bot? Data Analyst Bot is a Telegram bot that answers data analysis questions with an LLM agent.
+What is the tech stack of Micro LLM? Micro LLM is built with Python and PyTorch.
+Tell me a fact about OllamaChain. OllamaChain lets the user change the system prompt.
+Tell me a fact about Environmental Monitoring. Environmental Monitoring measures temperature and pressure with a BMP280 sensor.
+What degrees is Udit doing? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+Which languages does Udit use? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+Tell me about Penguin Prediction. Penguin Prediction is a small neural network that predicts the species of a penguin.
+
+Describe Penguin Prediction. Penguin Prediction is a small neural network that predicts the species of a penguin.
+What languages does Udit code in? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+When did Udit start at CopperPilot? Udit joined CopperPilot in June 2026.
+What is the degree of Udit at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+Tell me a fact about Brain Tumor Detection. In Brain Tumor Detection, users upload an MRI image on a web page.
+What is Household Services? Household Services is a home services platform for admins, professionals and customers.
+Tell me a fact about Brain Tumor Detection. Brain Tumor Detection has three convolutional layers.
+How does the scoring work at CopperPilot? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+
+Describe MLOps Task. MLOps Task is a reproducible batch job that makes trading signals from a rolling mean.
+How much hardware experience does Udit have? Udit has more than 6 years of experience with embedded and edge systems.
+Tell me a fact about Hospital Management System. Hospital Management System helps hospitals avoid scheduling conflicts.
+What is the IIT Madras CGPA of Udit? The CGPA of Udit at IIT Madras is 8.37.
+What is the tech stack of Hospital Management System? Hospital Management System is built with Flask, Vue.js and Celery.
+What does Udit use for audio? For audio, Udit uses Librosa and torchaudio.
+Tell me about Physics GPT. Physics GPT is a decoder-only Transformer that answers Class 11 physics questions.
+When does Udit finish college? Udit started both degrees in 2023 and will finish in 2027.
+
+How are the agents scored? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+What does Udit study at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+How was OLED Studio made? OLED Studio is built with an ESP32, an SSD1306 display and WebSockets.
+What does Udit use to run local LLMs? Udit runs local language models with Ollama, LangChain and LangGraph.
+Tell me about Number Plate Recognition. Number Plate Recognition is a system that reads number plates from live video.
+Which tools does Hospital Management System use? Hospital Management System is built with Flask, Vue.js and Celery.
+Which LLM projects did Udit build? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+Tell me a fact about Number Plate Recognition. Number Plate Recognition finds the plate with YOLO and reads it with EasyOCR.
+
+MLOps Task is a project by Udit.
+It is a reproducible batch job that makes trading signals from a rolling mean.
+It uses Python and Docker.
+MLOps Task writes its metrics to a JSON file.
+
+How does the scoring work at CopperPilot? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+Which tools does Protein Structure Prediction use? Protein Structure Prediction is built with PyTorch, a BiRNN and a BiGRU.
+Which tools does Music Genre Classification use? Music Genre Classification is built with PyTorch, LightGBM, Librosa, torchaudio and Gradio.
+Tell me a fact about Music Genre Classification. The best model of Music Genre Classification is an Audio Spectrogram Transformer with 93 percent accuracy.
+Describe Physics GPT. Physics GPT is a decoder-only Transformer that answers Class 11 physics questions.
+Tell me a fact about Data Analyst Bot. Data Analyst Bot replies with one JSON object.
+What is the role of Udit at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+What is Placement Portal? Placement Portal is a campus recruitment platform for admins, companies and students.
+
+What is OllamaChain? OllamaChain is a desktop chat app that runs language models locally.
+What is the IIT Madras CGPA of Udit? The CGPA of Udit at IIT Madras is 8.37.
+Tell me a fact about SmartHive. SmartHive came before SmartHive V2.
+Tell me a fact about OllamaChain. OllamaChain is private, because chats never leave the computer.
+How does Udit optimize models? Udit optimizes models with quantization, pruning and latency tuning.
+Describe Placement Portal. Placement Portal is a campus recruitment platform for admins, companies and students.
+Tell me a fact about Protein Structure Prediction. Protein Structure Prediction predicts eight classes, such as helix, strand and turn.
+How does the benchmarking framework work? Each case runs on a real PCB project, and the output is compared to a reference project.
+
+Environmental Monitoring is a project by Udit.
+It is a gas and weather monitor with a live web dashboard.
+It uses Arduino, Python, WebSockets and gas sensors.
+Environmental Monitoring measures carbon dioxide with an MQ135 sensor.
+Environmental Monitoring measures smoke, LPG and carbon monoxide with an MQ2 sensor.
+Environmental Monitoring measures temperature and pressure with a BMP280 sensor.
+Environmental Monitoring runs fully on the local device.
+
+What is the GitHub username of Udit? The GitHub username of Udit is udit1567.
+What is the tech stack of Air Mouse? Air Mouse is built with an ESP32, an MPU6050 motion sensor and Bluetooth.
+What is circuit_forge? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+What is in the evaluation reports? The reports cover scores, tool usage, token usage and timeouts.
+Tell me a fact about Penguin Prediction. In Penguin Prediction, users fill in a web form.
+Tell me a fact about Corrective RAG Tutor. Corrective RAG Tutor filters the text sentence by sentence before it answers.
+Which city is Udit from? Udit lives in Varanasi, Uttar Pradesh, India.
+Which ML tools does Udit use? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+
+Which tools does SmartHive use? SmartHive is built with Flask, React, SQLite, YOLOv8, ESP32 and ESP32-CAM.
+Tell me a fact about Household Services. In Household Services, customers book services and write requests.
+Which LLM projects did Udit build? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+What is Cinema Audience Forecasting? Cinema Audience Forecasting is a time-series project that predicts daily cinema audiences.
+Which programming languages does Udit know? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+Tell me a fact about Sense to Act. Sense to Act reacts to events instead of polling.
+Is Udit open to work? Udit is open to internships and full-time roles in software and ML.
+Where is CopperPilot located? CopperPilot is in Houston, Texas, USA.
+
+Tell me a fact about Music Genre Classification. Music Genre Classification mixes vocals, drums and bass from different songs to train.
+Tell me a fact about Car Price Prediction. Car Price Prediction is protected by JWT login and API keys.
+What kind of projects does Udit make? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+Tell me a fact about Gyro Gamepad. In Gyro Gamepad, the Raspberry Pi Pico acts as a USB game controller.
+What does MMMUT stand for? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+Which tools does MLOps Task use? MLOps Task is built with Python and Docker.
+Describe OLED Studio. OLED Studio is a web page on an ESP32 that controls a small OLED screen.
+Describe Gemma Chat. Gemma Chat is a small web chatbot that runs the gemma3 model locally.
+
+Intrusion Detection is a project by Udit.
+It is an edge AI system that detects people and sends Telegram alerts.
+It uses Python, a camera and the Arduino UNO Q.
+Intrusion Detection runs on the device without the cloud.
+Intrusion Detection has a web page to change the confidence threshold.
+
+Which hardware projects did Udit build? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+What did Udit win? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+What is the GitHub username of Udit? The GitHub username of Udit is udit1567.
+Which tools does Environmental Monitoring use? Environmental Monitoring is built with Arduino, Python, WebSockets and gas sensors.
+Where does Udit study? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Can you explain PDSA? PDSA is a collection of data structures and algorithms.
+How was PDSA made? PDSA is built with Python.
+Tell me a fact about Spam Email Detection. Spam Email Detection turns the text into numbers with a vectorizer.
+
+What does Udit study at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+What is the GitHub username of Udit? The GitHub username of Udit is udit1567.
+When was circuit_forge started? Udit started circuit_forge in 2023.
+What is the GitHub of Udit? The GitHub username of Udit is udit1567.
+What is Data Analyst Bot built with? Data Analyst Bot is built with FastAPI, pandas, NumPy and the Telegram Bot API.
+Tell me a fact about Music Genre Classification. In Music Genre Classification, LightGBM and the CNN-BiLSTM both reached about 90 percent.
+Tell me a fact about Cinema Audience Forecasting. Cinema Audience Forecasting predicts one day, adds it to the history and repeats.
+Which tools does Household Services use? Household Services is built with Flask, Jinja2, Bootstrap and SQLite.
+
+Car Price Prediction is a project by Udit.
+It is an API that predicts the price of used cars.
+It uses FastAPI, Redis, Docker, Prometheus and Grafana.
+Car Price Prediction uses the company, year, fuel type and kilometers driven.
+Car Price Prediction is protected by JWT login and API keys.
+Car Price Prediction uses Redis to answer repeated requests faster.
+Car Price Prediction is monitored with Prometheus and Grafana.
+
+What is the CGPA of Udit at IIT Madras? The CGPA of Udit at IIT Madras is 8.37.
+Which tools does Physics GPT use? Physics GPT is built with PyTorch and FastAPI.
+Tell me about Sense to Act. Sense to Act is a system where hand gestures control real hardware.
+Which company does Udit work for? Udit works at CopperPilot as a Software Engineering Intern.
+What is the tech stack of Placement Portal? Placement Portal is built with Flask, Vue.js, SQLite, Redis, Celery and Bootstrap.
+Tell me a fact about Air Mouse. Air Mouse has buttons for left click, right click and scrolling.
+Which tools does Car Price Prediction use? Car Price Prediction is built with FastAPI, Redis, Docker, Prometheus and Grafana.
+How was SmartHive made? SmartHive is built with Flask, React, SQLite, YOLOv8, ESP32 and ESP32-CAM.
+
+Tell me about Air Mouse. Air Mouse is a wireless mouse that moves the cursor when you move your hand.
+Tell me a fact about Air Mouse. Air Mouse uses a moving average filter to reduce jitter.
+How many followers does circuit_forge have? circuit_forge has more than 23,000 followers on Instagram.
+What is the tech stack of Phone Detector? Phone Detector is built with YOLO, OpenCV and the Telegram Bot API.
+How many GitHub repos does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+What does Udit like? Udit likes working where software, machine learning and hardware meet.
+Where is Udit a student? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Which LLM tools does Udit use? Udit runs local language models with Ollama, LangChain and LangGraph.
+
+Udit Maurya is a Software and ML Engineer from Varanasi, India.
+Udit lives in Varanasi, Uttar Pradesh, India.
+Udit works at CopperPilot as a Software Engineering Intern.
+Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+Udit joined CopperPilot in June 2026.
+CopperPilot makes an AI agent for electronics and PCB design.
+CopperPilot is in Houston, Texas, USA.
+Each case runs on a real PCB project, and the output is compared to a reference project.
+The scoring combines deterministic JavaScript checks with LLM-based scoring.
+The reports cover scores, tool usage, token usage and timeouts.
+Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+Udit studies at IIT Madras and at MMMUT Gorakhpur.
+At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+The CGPA of Udit at IIT Madras is 8.37.
+The CGPA of Udit at MMMUT is 8.98.
+Udit started both degrees in 2023 and will finish in 2027.
+MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+For the frontend, Udit uses Vue.js and Next.js.
+Udit uses SQLite, MySQL and PostgreSQL.
+For computer vision, Udit uses YOLO and OpenCV.
+For audio, Udit uses Librosa and torchaudio.
+Udit runs local language models with Ollama, LangChain and LangGraph.
+Udit works with Git, Docker, Linux and Jupyter.
+Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Udit likes working where software, machine learning and hardware meet.
+Udit wants to take models out of notebooks and run them reliably on real devices.
+Udit optimizes models with quantization, pruning and latency tuning.
+Udit has more than 6 years of experience with embedded and edge systems.
+circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+circuit_forge has more than 23,000 followers on Instagram.
+Udit started circuit_forge in 2023.
+Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+Udit is open to internships and full-time roles in software and ML.
+The GitHub username of Udit is udit1567.
+In December 2026, Udit had 45 public repositories on GitHub.
+The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+
+Physics GPT is a project by Udit.
+It is a decoder-only Transformer that answers Class 11 physics questions.
+It uses PyTorch and FastAPI.
+Physics GPT covers the chapter Motion in a Plane.
+Physics GPT has 6 layers and 8 attention heads.
+Physics GPT knows about vectors, projectile motion and circular motion.
+Physics GPT has its own tokenizer and vocabulary.
+
+Which ML projects did Udit build? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+What is the most popular repo of Udit? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Tell me a fact about Spam Email Detection. Spam Email Detection has a simple web page.
+Tell me about Task App. Task App is an Android app for managing tasks.
+Why does Udit like Edge AI? Udit wants to take models out of notebooks and run them reliably on real devices.
+What is Corrective RAG Tutor? Corrective RAG Tutor is a tutor that grades its own sources and falls back to web search.
+What is Intrusion Detection built with? Intrusion Detection is built with Python, a camera and the Arduino UNO Q.
+How does Udit test AI agents? Each case runs on a real PCB project, and the output is compared to a reference project.
+
+Which boards does Udit use? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+What is Gyro Gamepad? Gyro Gamepad is a wireless motion-controlled gamepad.
+What tools does Udit work with? Udit works with Git, Docker, Linux and Jupyter.
+Since when does Udit work at CopperPilot? Udit joined CopperPilot in June 2026.
+Tell me a fact about Micro LLM. Micro LLM has 4 decoder blocks and 4 attention heads.
+How does the benchmarking framework work? Each case runs on a real PCB project, and the output is compared to a reference project.
+Tell me about PDSA. PDSA is a collection of data structures and algorithms.
+Did Udit win any prize? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+
+Tell me about SmartHive. SmartHive is the first version of the IoT farm monitoring and surveillance system.
+What does Udit use for audio? For audio, Udit uses Librosa and torchaudio.
+Tell me about Udit. Udit Maurya is a Software and ML Engineer from Varanasi, India.
+Tell me a fact about Cinema Audience Forecasting. Cinema Audience Forecasting merges the BookNow and CinePOS booking systems.
+What is Spam Email Detection? Spam Email Detection is a classifier that finds spam emails.
+Which tools does Corrective RAG Tutor use? Corrective RAG Tutor is built with FastAPI, LangGraph, ChromaDB, Ollama and Next.js.
+Tell me a fact about Gemma Chat. Gemma Chat streams its answers to the browser.
+Where is CopperPilot? CopperPilot is in Houston, Texas, USA.
+
+Which ML libraries does Udit know? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Tell me a fact about Data Analyst Bot. Udit built Data Analyst Bot for the Tools in Data Science course at IIT Madras.
+Tell me a fact about Physics GPT. Physics GPT covers the chapter Motion in a Plane.
+What is PDSA built with? PDSA is built with Python.
+Which ML libraries does Udit know? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Did Udit win any prize? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+Which tools does SmartHive V2 use? SmartHive V2 is built with Vue 3, Flask, SQLAlchemy, JWT, YOLOv8 and Docker.
+What is the tech stack of Car Price Prediction? Car Price Prediction is built with FastAPI, Redis, Docker, Prometheus and Grafana.
+
+What is MMMUT? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+What does Udit build at CopperPilot? Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+What is the most popular repo of Udit? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+Tell me a fact about Penguin Prediction. Penguin Prediction was built to learn neural networks from scratch.
+Tell me about Spider Bot. Spider Bot is a four-legged walking robot with live video.
+Describe Air Mouse. Air Mouse is a wireless mouse that moves the cursor when you move your hand.
+Tell me about Hospital Management System. Hospital Management System is a web app for admins, doctors and patients.
+What is CopperPilot? CopperPilot makes an AI agent for electronics and PCB design.
+
+Tell me about Phone Detector. Phone Detector is a camera monitor that sends a Telegram alert when it sees a mobile phone.
+What degrees is Udit doing? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+Tell me a fact about Music Genre Classification. Music Genre Classification runs on Hugging Face Spaces.
+What is the tech stack of Pico Oscilloscope? Pico Oscilloscope is built with a Raspberry Pi Pico and the Scoppy app.
+What tools does Udit work with? Udit works with Git, Docker, Linux and Jupyter.
+What is the tech stack of OllamaChain? OllamaChain is built with Electron, LangChain.js, Node.js and Ollama.
+Which tools does Penguin Prediction use? Penguin Prediction is built with PyTorch.
+When did Udit start circuit_forge? Udit started circuit_forge in 2023.
+
+OllamaChain is a project by Udit.
+It is a desktop chat app that runs language models locally.
+It uses Electron, LangChain.js, Node.js and Ollama.
+OllamaChain is private, because chats never leave the computer.
+OllamaChain can download new models from inside the app.
+OllamaChain lets the user change the system prompt.
+OllamaChain saves the chat history on the computer.
+OllamaChain shows markdown and highlighted code.
+
+Describe Phone Detector. Phone Detector is a camera monitor that sends a Telegram alert when it sees a mobile phone.
+When was circuit_forge started? Udit started circuit_forge in 2023.
+Name some LLM projects by Udit. Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+How are the agents scored? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+Is Udit looking for a job? Udit is open to internships and full-time roles in software and ML.
+What is Car Price Prediction built with? Car Price Prediction is built with FastAPI, Redis, Docker, Prometheus and Grafana.
+Tell me a fact about Task App. Tasks in Task App have low, medium or high priority.
+What degrees is Udit doing? Udit studies Data Science at IIT Madras and Electronics and Communication Engineering at MMMUT.
+
+Describe Cinema Audience Forecasting. Cinema Audience Forecasting is a time-series project that predicts daily cinema audiences.
+Which tools does Age and Gender Prediction use? Age and Gender Prediction is built with PyTorch and ResNet18.
+Describe Gyro Gamepad. Gyro Gamepad is a wireless motion-controlled gamepad.
+What does Udit like? Udit likes working where software, machine learning and hardware meet.
+Tell me a fact about SmartHive. SmartHive measures air quality with an MQ-135 sensor.
+Tell me a fact about Micro LLM. Micro LLM uses a causal mask, so it cannot see future characters.
+Is Udit open to work? Udit is open to internships and full-time roles in software and ML.
+What did Udit win? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+
+Tell me a fact about PDSA. PDSA has linked lists, stacks, queues and graphs.
+What are the web projects of Udit? Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+Tell me a fact about Hospital Management System. Hospital Management System keeps track of patient history.
+Tell me about Environmental Monitoring. Environmental Monitoring is a gas and weather monitor with a live web dashboard.
+What is the tech stack of Age and Gender Prediction? Age and Gender Prediction is built with PyTorch and ResNet18.
+When did Udit join CopperPilot? Udit joined CopperPilot in June 2026.
+Which frontend tools does Udit know? For the frontend, Udit uses Vue.js and Next.js.
+Tell me a fact about SmartHive V2. SmartHive V2 detects leaf disease from a photo or a live stream.
+
+Which LLM projects did Udit build? Udit built Corrective RAG Tutor, OllamaChain, Physics GPT and Gemma Chat.
+What is the MMMUT CGPA of Udit? The CGPA of Udit at MMMUT is 8.98.
+Which audio tools does Udit know? For audio, Udit uses Librosa and torchaudio.
+Tell me a fact about Brain Tumor Detection. The classes of Brain Tumor Detection are glioma, meningioma, pituitary tumor and no tumor.
+Did Udit win any prize? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+What are the ML projects of Udit? Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+What is the degree of Udit at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+Which programming languages does Udit know? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+
+Spam Email Detection is a project by Udit.
+It is a classifier that finds spam emails.
+It uses Python and scikit-learn.
+Spam Email Detection turns the text into numbers with a vectorizer.
+Spam Email Detection has a simple web page.
+
+What kind of projects does Udit make? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+What is Gemma Chat built with? Gemma Chat is built with FastAPI, LangGraph, LangChain and Ollama.
+What does Udit build? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+Tell me about Cinema Audience Forecasting. Cinema Audience Forecasting is a time-series project that predicts daily cinema audiences.
+What does Udit use to run local LLMs? Udit runs local language models with Ollama, LangChain and LangGraph.
+What is Age and Gender Prediction built with? Age and Gender Prediction is built with PyTorch and ResNet18.
+Which tools does Gyro Gamepad use? Gyro Gamepad is built with an Arduino Nano, an MPU6050, ESP-01 modules and a Raspberry Pi Pico.
+What languages does Udit code in? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+
+Which tools does Spider Bot use? Spider Bot is built with an Arduino Nano, an ESP32-CAM and 12 servo motors.
+What is CopperPilot? CopperPilot makes an AI agent for electronics and PCB design.
+When did Udit start circuit_forge? Udit started circuit_forge in 2023.
+Tell me a fact about SmartHive. SmartHive measures temperature and humidity with a DHT11 sensor.
+What is circuit_forge? circuit_forge is a community run by Udit around AI-powered hardware and robotics.
+Tell me a fact about Data Analyst Bot. Data Analyst Bot writes and runs Python code to find the answer.
+Tell me a fact about Age and Gender Prediction. Age and Gender Prediction first trains the new heads and then the whole network.
+What is the job of Udit? Udit works at CopperPilot as a Software Engineering Intern.
+
+What are the hardware projects of Udit? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+Which hardware projects did Udit build? Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+Which developer tools does Udit use? Udit works with Git, Docker, Linux and Jupyter.
+Which tools does Brain Tumor Detection use? Brain Tumor Detection is built with PyTorch, Flask and TensorBoard.
+Where does Udit live? Udit lives in Varanasi, Uttar Pradesh, India.
+Tell me a fact about Physics GPT. Physics GPT has its own tokenizer and vocabulary.
+What hardware does Udit work with? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Tell me a fact about Hospital Management System. Hospital Management System manages patients, doctors, appointments and treatments.
+
+What is Age and Gender Prediction? Age and Gender Prediction is a network that predicts age and gender from face images.
+What is the tech stack of Cinema Audience Forecasting? Cinema Audience Forecasting is built with Python, LightGBM, XGBoost and pandas.
+What does Udit use for the frontend? For the frontend, Udit uses Vue.js and Next.js.
+Tell me a fact about OLED Studio. OLED Studio works in the browser without extra software.
+What do the evaluation reports show? The reports cover scores, tool usage, token usage and timeouts.
+Tell me a fact about OllamaChain. OllamaChain saves the chat history on the computer.
+What is the tech stack of Gyro Gamepad? Gyro Gamepad is built with an Arduino Nano, an MPU6050, ESP-01 modules and a Raspberry Pi Pico.
+Which programming languages does Udit know? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+
+Can you explain Penguin Prediction? Penguin Prediction is a small neural network that predicts the species of a penguin.
+How was Music Genre Classification made? Music Genre Classification is built with PyTorch, LightGBM, Librosa, torchaudio and Gradio.
+How was Sense to Act made? Sense to Act is built with Python, computer vision and the Arduino UNO Q.
+How was SmartHive V2 made? SmartHive V2 is built with Vue 3, Flask, SQLAlchemy, JWT, YOLOv8 and Docker.
+Can you explain Protein Structure Prediction? Protein Structure Prediction is a model that predicts the secondary structure of proteins.
+How was Protein Structure Prediction made? Protein Structure Prediction is built with PyTorch, a BiRNN and a BiGRU.
+Can you explain Air Mouse? Air Mouse is a wireless mouse that moves the cursor when you move your hand.
+What is the frontend stack of Udit? For the frontend, Udit uses Vue.js and Next.js.
+Can you explain OLED Studio? OLED Studio is a web page on an ESP32 that controls a small OLED screen.
+Name some ML projects by Udit. Udit built Music Genre Classification, Cinema Audience Forecasting and Brain Tumor Detection.
+Can you explain Placement Portal? Placement Portal is a campus recruitment platform for admins, companies and students.
+Can you explain Car Price Prediction? Car Price Prediction is an API that predicts the price of used cars.
+Can you explain Task App? Task App is an Android app for managing tasks.
+What is the top repository of Udit? The most popular repo is Circuit_forge, with 278 stars in December 2026.
+How was Placement Portal made? Placement Portal is built with Flask, Vue.js, SQLite, Redis, Celery and Bootstrap.
+Can you explain Sense to Act? Sense to Act is a system where hand gestures control real hardware.
+What is in the toolbox of Udit? Udit works with Git, Docker, Linux and Jupyter.
+How was Number Plate Recognition made? Number Plate Recognition is built with YOLO, EasyOCR, OpenCV, Flask and SQLite.
+How was Spider Bot made? Spider Bot is built with an Arduino Nano, an ESP32-CAM and 12 servo motors.
+Which degree is Udit doing at MMMUT? At MMMUT, Udit is doing a B.Tech in Electronics and Communication Engineering with IoT.
+How was Hospital Management System made? Hospital Management System is built with Flask, Vue.js and Celery.
+How was Pico Oscilloscope made? Pico Oscilloscope is built with a Raspberry Pi Pico and the Scoppy app.
+Can you explain Household Services? Household Services is a home services platform for admins, professionals and customers.
+What scores the AI agents? The scoring combines deterministic JavaScript checks with LLM-based scoring.
+How was Physics GPT made? Physics GPT is built with PyTorch and FastAPI.
+Can you explain Phone Detector? Phone Detector is a camera monitor that sends a Telegram alert when it sees a mobile phone.
+Name some hardware projects by Udit. Udit built Air Mouse, Spider Bot, Gyro Gamepad, a pocket ECG and a flight radar.
+How was Intrusion Detection made? Intrusion Detection is built with Python, a camera and the Arduino UNO Q.
+Can you explain Number Plate Recognition? Number Plate Recognition is a system that reads number plates from live video.
+Can you explain Spider Bot? Spider Bot is a four-legged walking robot with live video.
+Who employs Udit? Udit works at CopperPilot as a Software Engineering Intern.
+Can you explain SmartHive V2? SmartHive V2 is a full-stack IoT monitoring platform with live sensors and YOLOv8 detection.
+How was Brain Tumor Detection made? Brain Tumor Detection is built with PyTorch, Flask and TensorBoard.
+How is Udit scoring at MMMUT? The CGPA of Udit at MMMUT is 8.98.
+How was OllamaChain made? OllamaChain is built with Electron, LangChain.js, Node.js and Ollama.
+Is Udit experienced with hardware? Udit has more than 6 years of experience with embedded and edge systems.
+Can you explain Image Compressor? Image Compressor is a web tool that compresses images with PCA.
+What sort of things does Udit create? Udit builds full-stack apps, deep learning models, AI agents and IoT devices.
+How was Spam Email Detection made? Spam Email Detection is built with Python and scikit-learn.
+How large is the circuit_forge community? circuit_forge has more than 23,000 followers on Instagram.
+How does Udit run language models? Udit runs local language models with Ollama, LangChain and LangGraph.
+Can you explain Intrusion Detection? Intrusion Detection is an edge AI system that detects people and sends Telegram alerts.
+Can you explain Music Genre Classification? Music Genre Classification is a classifier that sorts noisy 30-second songs into 10 genres.
+Tell me about CopperPilot. CopperPilot makes an AI agent for electronics and PCB design.
+What do the reports cover? The reports cover scores, tool usage, token usage and timeouts.
+How was Household Services made? Household Services is built with Flask, Jinja2, Bootstrap and SQLite.
+Which city is CopperPilot in? CopperPilot is in Houston, Texas, USA.
+How was Penguin Prediction made? Penguin Prediction is built with PyTorch.
+How was MLOps Task made? MLOps Task is built with Python and Docker.
+Which degree is Udit doing at IIT Madras? At IIT Madras, Udit is doing a B.S. in Data Science and Applications.
+Can you explain Data Analyst Bot? Data Analyst Bot is a Telegram bot that answers data analysis questions with an LLM agent.
+How was Phone Detector made? Phone Detector is built with YOLO, OpenCV and the Telegram Bot API.
+What are the coding languages of Udit? Udit codes in Python, JavaScript, TypeScript, SQL, Java and C.
+How was Gemma Chat made? Gemma Chat is built with FastAPI, LangGraph, LangChain and Ollama.
+What is Udit interested in? Udit likes working where software, machine learning and hardware meet.
+Can you explain SmartHive? SmartHive is the first version of the IoT farm monitoring and surveillance system.
+How was Car Price Prediction made? Car Price Prediction is built with FastAPI, Redis, Docker, Prometheus and Grafana.
+What roles is Udit open to? Udit is open to internships and full-time roles in software and ML.
+What is the backend stack of Udit? For the backend, Udit uses Flask, FastAPI, Node.js, SQLAlchemy, Celery and Redis.
+Introduce Udit. Udit Maurya is a Software and ML Engineer from Varanasi, India.
+How was Gyro Gamepad made? Gyro Gamepad is built with an Arduino Nano, an MPU6050, ESP-01 modules and a Raspberry Pi Pico.
+Can you explain Gyro Gamepad? Gyro Gamepad is a wireless motion-controlled gamepad.
+Can you explain MLOps Task? MLOps Task is a reproducible batch job that makes trading signals from a rolling mean.
+Which microcontrollers does Udit use? Udit works with ESP32, ESP8266, Arduino and Raspberry Pi Pico boards.
+Can you explain Hospital Management System? Hospital Management System is a web app for admins, doctors and patients.
+How is Udit scoring at IIT Madras? The CGPA of Udit at IIT Madras is 8.37.
+Which award does Udit have? Udit secured 2nd rank in IOMATIC 2025 at IIT BHU Technex.
+Can you explain Physics GPT? Physics GPT is a decoder-only Transformer that answers Class 11 physics questions.
+How was Image Compressor made? Image Compressor is built with FastAPI, NumPy and Pillow.
+Name some web apps by Udit. Udit built SmartHive V2, Placement Portal, Household Services and a Hospital Management System.
+What is the ML stack of Udit? For machine learning, Udit uses PyTorch, scikit-learn, LightGBM and XGBoost.
+Can you explain Environmental Monitoring? Environmental Monitoring is a gas and weather monitor with a live web dashboard.
+Which colleges does Udit go to? Udit studies at IIT Madras and at MMMUT Gorakhpur.
+Can you explain Age and Gender Prediction? Age and Gender Prediction is a network that predicts age and gender from face images.
+Where is the code of Udit? The GitHub username of Udit is udit1567.
+How was Environmental Monitoring made? Environmental Monitoring is built with Arduino, Python, WebSockets and gas sensors.
+How many public repos does Udit have? In December 2026, Udit had 45 public repositories on GitHub.
+Describe the work of Udit at CopperPilot. Udit builds benchmarking and evaluation systems for AI agents that design PCBs.
+Can you explain Brain Tumor Detection? Brain Tumor Detection is a CNN that classifies brain MRI scans into four classes.
+What does Udit think about Edge AI? Udit wants to take models out of notebooks and run them reliably on real devices.
+How was Corrective RAG Tutor made? Corrective RAG Tutor is built with FastAPI, LangGraph, ChromaDB, Ollama and Next.js.
+How was Task App made? Task App is built with Kotlin.
+How was Cinema Audience Forecasting made? Cinema Audience Forecasting is built with Python, LightGBM, XGBoost and pandas.
+In which year does Udit graduate? Udit started both degrees in 2023 and will finish in 2027.
+Can you explain Spam Email Detection? Spam Email Detection is a classifier that finds spam emails.
+What is the full name of MMMUT? MMMUT is Madan Mohan Malaviya University of Technology in Gorakhpur.
+What is the audio stack of Udit? For audio, Udit uses Librosa and torchaudio.
+Can you explain Micro LLM? Micro LLM is a small GPT-style language model that learns about Udit.
+How old is circuit_forge? Udit started circuit_forge in 2023.
+How does Udit speed up models? Udit optimizes models with quantization, pruning and latency tuning.
+How was Age and Gender Prediction made? Age and Gender Prediction is built with PyTorch and ResNet18.
+Can you explain Cinema Audience Forecasting? Cinema Audience Forecasting is a time-series project that predicts daily cinema audiences.
+How was Data Analyst Bot made? Data Analyst Bot is built with FastAPI, pandas, NumPy and the Telegram Bot API.

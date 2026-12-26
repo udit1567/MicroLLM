@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Trained models (recreate with: python train.py)
+*.pt
+
+# macOS
+.DS_Store
